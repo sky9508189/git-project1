@@ -10,7 +10,6 @@ def list_notes():
 
 def main():
     add_note("My first note")
-    list_notes()
 
 if __name__ == "__main__":
     main()
