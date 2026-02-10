@@ -6,11 +6,11 @@ def add_note(note):
 
 
 def list_notes():
-    print(notes[10])
+    for i, note in enumerate(notes, start=1):
+        print(f"{i}. {note}")
 
 def main():
     add_note("My first note")
-    list_notes()
 
 if __name__ == "__main__":
     main()
