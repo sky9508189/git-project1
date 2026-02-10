@@ -7,7 +7,7 @@ def add_note(note):
 
 def list_notes():
     for i, note in enumerate(notes, start=1):
-        print(f"{i}. {note}")
+        print(notes[10])
 
 def main():
     add_note("My first note")
